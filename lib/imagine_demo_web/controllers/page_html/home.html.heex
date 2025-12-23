@@ -1,0 +1,43 @@
+<.flash_group flash={@flash} />
+<div class="px-4 py-10 sm:px-6 sm:py-28 lg:px-8 xl:px-28 xl:py-32">
+  <div class="mx-auto max-w-4xl">
+    <h1 class="text-4xl font-bold mb-4">Imagine Demo</h1>
+    <p class="text-lg text-gray-600 mb-8">
+      Testing the Imagine library for commercial-quality image generation in Elixir.
+    </p>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-8">
+      <h2 class="text-xl font-semibold mb-3">Available Test Endpoints</h2>
+      <p class="text-sm text-gray-600 mb-4">
+        Each test endpoint is focused on a specific feature or use case.
+      </p>
+
+      <div class="space-y-3">
+        <a
+          href="/test/basic-generate"
+          class="block bg-white hover:bg-gray-50 rounded-lg p-4 border border-gray-200 transition"
+        >
+          <h3 class="font-semibold text-lg mb-1">Basic Generate</h3>
+          <p class="text-sm text-gray-600">
+            Tests the simplest possible usage: <code class="bg-gray-100 px-1 rounded">Imagine.generate/2</code>
+          </p>
+          <p class="text-xs text-gray-500 mt-2">
+            Tests: API works, Python subprocess, FLUX.1-schnell model loading, basic generation
+          </p>
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 rounded-lg p-6">
+      <h2 class="text-xl font-semibold mb-3">About Imagine</h2>
+      <p class="text-sm text-gray-700 mb-3">
+        Imagine is a commercial-quality image generation library for Elixir, supporting:
+      </p>
+      <ul class="list-disc ml-6 space-y-1 text-sm text-gray-700">
+        <li><strong>FLUX.1-dev</strong>: 12B parameters, 28 steps, excellent quality</li>
+        <li><strong>FLUX.1-schnell</strong>: 12B parameters, 4 steps, fast (recommended for testing)</li>
+        <li><strong>Extensible</strong>: Designed to support future models</li>
+      </ul>
+    </div>
+  </div>
+</div>
